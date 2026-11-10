@@ -335,3 +335,7 @@ main p,main li,main summary,main h1,main h2,main h3,.card{overflow-wrap:anywhere
 
 .home-photo{margin:0;line-height:0}
 .home-photo img{display:block;width:100%;height:auto;border:1px solid var(--line)}
+
+.hoods-block{margin-top:28px;padding-top:20px;border-top:1px solid var(--line,#D5DCDB)}
+.hoods-block h3{margin:0 0 6px;font-size:1.15rem}
+.hoods-block p{margin:0 0 10px}
